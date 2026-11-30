@@ -78,7 +78,10 @@ if (filters) {
   }
 
   function openLinkedEvent() {
-    const event = events.find((item) => location.hash === `#${item.id}`);
+    const event = events.find((item) =>
+      location.hash === `#${item.id}` ||
+      (item.dataset.previousId && location.hash === `#${item.dataset.previousId}`)
+    );
     if (!event) return;
     if (event.hidden) {
       filters.reset();
