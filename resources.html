@@ -69,6 +69,25 @@ sender('c4e6f63fa28992')
         <a class="rv-btn" href="#competitor-handbook">Read the Competitor Handbook</a>
         <a class="rv-btn rv-btn-ghost" href="https://drive.google.com/file/d/1ZzztuXkIlGwrt5k-pBmCxcsvgXy6YPs8/view?usp=sharing" target="_blank" rel="noopener">Download the handbook (PDF)</a>
       </div>
+      <figure class="rs-format">
+        <a href="images/tournaments/match-format.webp" class="rs-format-open" aria-label="Enlarge the structure of a round diagram"><img src="images/tournaments/match-format.webp" width="1000" height="515" alt="Diagram of how a round works: coin toss, Team A presents (5 minutes), Team B comments (3 minutes), Team A responds (3 minutes), judges question Team A (7 minutes) and score, then the roles reverse for Part II" loading="lazy"></a>
+        <figcaption><strong>Structure of a round</strong><span>Click to enlarge</span></figcaption>
+      </figure>
+      <dialog class="rs-format-dlg" id="rs-format-dlg" aria-label="Structure of a round"><button type="button" class="rs-format-x" aria-label="Close">&times;</button><img src="images/tournaments/match-format.webp" width="1000" height="515" alt="Diagram of how a round works: coin toss, presentation, commentary, response, judges' questions and scoring, then roles reverse"></dialog>
+      <style>
+      .rs-format{margin:26px 0 0;display:flex;align-items:center;gap:16px;max-width:460px}
+      .rs-format-open{flex:0 0 200px;display:block;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in;transition:box-shadow .15s,border-color .15s}
+      .rs-format-open:hover,.rs-format-open:focus-visible{border-color:var(--ink);box-shadow:0 8px 22px rgba(15,17,21,.12)}
+      .rs-format-open img{display:block;width:100%;height:auto}
+      .rs-format figcaption{font:400 14px/1.45 Inter,sans-serif;color:var(--ink2);display:flex;flex-direction:column;gap:2px}
+      .rs-format figcaption strong{font-weight:600;color:var(--ink);font-size:15px}
+      .rs-format-dlg{border:0;padding:0;border-radius:8px;max-width:min(1000px,94vw);background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+      .rs-format-dlg::backdrop{background:rgba(15,17,21,.7)}
+      .rs-format-dlg img{display:block;width:100%;height:auto}
+      .rs-format-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(15,17,21,.75);color:#fff;font-size:24px;line-height:36px;cursor:pointer}
+      @media(max-width:520px){.rs-format{flex-direction:column;align-items:flex-start}.rs-format-open{flex:none;width:100%}}
+      </style>
+      <script>(function(){var d=document.getElementById('rs-format-dlg'),a=document.querySelector('.rs-format-open');if(!d||!a||!d.showModal)return;a.addEventListener('click',function(e){e.preventDefault();d.showModal();});d.querySelector('.rs-format-x').addEventListener('click',function(){d.close();});d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
     </div>
     <div class="rs-video"><iframe src="https://www.youtube-nocookie.com/embed/Tn_cypNUIjU?rel=0" title="How a round is structured (2 minutes)" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><p class="rs-video-cap">How a round is structured &middot; 2 min</p></div>
   </div>
