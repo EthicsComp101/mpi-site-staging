@@ -6,6 +6,7 @@
 .ts-final-link{display:block;text-decoration:none}
 .ts-final-link:hover{box-shadow:0 12px 30px rgba(15,17,21,.18)}
 .ts-final-more{display:inline-block;margin-top:8px;font:600 13px/1.4 Inter,sans-serif;color:#F08A6C}
+@media (min-width:901px){.ts-groups-2{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.ts-groups{grid-template-columns:1fr}}
 .ts-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:4px 0 26px}
 .ts-cta .mpi-button{font-size:17px;padding:16px 30px}
@@ -30,6 +31,7 @@
 .ts-head .rv-sub{margin:10px 0 0}
 .ts-logo{display:block;height:34px;width:auto;margin:0 0 14px}
 .ts-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(min-width:1001px){.ts-cols-3{grid-template-columns:repeat(3,1fr)}}
 .ts-col{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:22px}
 .ts-col h3,.ts-junior h3{font:550 21px/1.25 Newsreader,Georgia,serif;margin:0 0 4px;color:var(--ink)}
 .ts-col-meta{font:500 12px/1.4 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
@@ -187,17 +189,7 @@ sender('c4e6f63fa28992')
       <h2 class="rv-h2">Ethics Olympiads</h2>
       <p class="rv-sub">Run in partnership with the Ethics Olympiad, based in Australia. MPI is an official licensee. Ethics Olympiads are for school-based teams only.</p>
     </div>
-    <div class="ts-groups">
-      <div class="ts-group">
-        <div class="ts-col">
-          <h3>Junior Ethics Olympiad</h3>
-          <p class="ts-col-meta">Ages 9&ndash;11</p>
-          <p class="ts-note">Standalone event &middot; three heats &middot; no international final</p>
-          <ul class="ts-events" role="list">
-            <li class="ts-event"><span class="ts-date">17 Apr 2027</span><div class="ts-event-body"><h4>Junior Pan Atlantic Ethics Olympiad</h4><p>Junior teams from Atlantic-facing regions &middot; Online</p><div class="ts-act"><a class="rv-btn" href="https://www.tkethics.org/tournaments/2027-junior-pan-atlantic-ethics-olympiad-1793539194476" target="_blank" rel="noopener">Register</a></div></div></li>
-          </ul>
-        </div>
-      </div>
+    <div class="ts-groups ts-groups-2">
       <div class="ts-group">
         <div class="ts-col">
           <h3>Middle School Ethics Olympiad</h3>
@@ -232,7 +224,14 @@ sender('c4e6f63fa28992')
       <h2 class="rv-h2">TKEthics Invitationals</h2>
       <p class="rv-sub">Run with TKEthics, a nonprofit. Open to school-based and non-school-based teams from anywhere in the world. Teams can form across schools, cities or countries, and the cases focus on technology and AI.</p>
     </div>
-    <div class="ts-cols">
+    <div class="ts-cols ts-cols-3">
+      <div class="ts-col">
+        <h3>Junior Invitational</h3>
+        <p class="ts-col-meta">Ages 9&ndash;11</p>
+        <ul class="ts-events" role="list">
+          <li class="ts-event"><span class="ts-date">17 Apr 2027</span><div class="ts-event-body"><h4>Junior TKEthics Invitational</h4><p>Junior teams, ages 9&ndash;11 &middot; Online &middot; Six cases published by 10 January 2027</p><div class="ts-act"><a class="rv-btn" href="https://www.tkethics.org/tournaments/2027-junior-tkethics-invitational" target="_blank" rel="noopener">Register</a></div></div></li>
+        </ul>
+      </div>
       <div class="ts-col">
         <h3>Invitationals</h3>
         <p class="ts-col-meta">Ages 10&ndash;18 &middot; Worldwide</p>
